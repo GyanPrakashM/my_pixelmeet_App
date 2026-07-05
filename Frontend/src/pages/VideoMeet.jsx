@@ -14,8 +14,9 @@ import ScreenShareIcon from '@mui/icons-material/ScreenShare'
 import StopscreenShareIcon from '@mui/icons-material/StopScreenShare'
 import ChatIcon from '@mui/icons-material/Chat'
 import SendIcon from '@mui/icons-material/Send';
+import server from '../environment.js';
 
-const server_url = 'http://localhost:8000';
+const server_url = server;
 
 var connections = {};
 
